@@ -8,13 +8,14 @@ The model uses:
 - category id
 
 Then it predicts a price.
-
+<img width="1536" height="1024" alt="ChatGPT Image Feb 25, 2026, 05_52_51 AM" src="https://github.com/user-attachments/assets/7335fcb4-ce07-4fa0-a493-9d04ba9a6662" />
 ## Data
 
 The notebook downloads this Kaggle dataset with `kagglehub`:
 `karkavelrajaj/amazon-sales-dataset`
 
 ## Notebook Content
+
 
 1. Load and clean the data (`discounted_price`, `discount_percentage`, `rating`).
 2. Convert category text to a numeric `category_id`.
