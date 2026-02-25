@@ -8,7 +8,8 @@ The model uses:
 - category id
 
 Then it predicts a price.
-<img width="1536" height="1024" alt="ChatGPT Image Feb 25, 2026, 05_52_51 AM" src="https://github.com/user-attachments/assets/7335fcb4-ce07-4fa0-a493-9d04ba9a6662" />
+<img width="1536" height="1024" alt="ChatGPT Image Feb 25, 2026, 05_56_09 AM" src="https://github.com/user-attachments/assets/914a079b-5885-45f1-8356-239f409ab0fe" />
+
 ## Data
 
 The notebook downloads this Kaggle dataset with `kagglehub`:
